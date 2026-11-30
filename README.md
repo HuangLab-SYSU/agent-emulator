@@ -10,7 +10,11 @@ AgentEmulator is an **experimental tool** for scenarios that combine AI agent be
 
 ### Demo Video
 
-[**AgentEmulator Demo Video**](https://www.bilibili.com/video/BV1d54g6oEST/) (on Bilibili)
+[**AgentEmulator Demo Video | The scenario of intelligent agents conducting computing power transactions**](https://www.bilibili.com/video/BV1d54g6oEST/) ( Bilibili )
+
+[**AgentEmulator v1.0 Demo Video**](https://www.bilibili.com/video/BV1wW1QzmEhA/) ( Bilibili )
+
+[**AgentEmulator v2.0 Demo Video**](https://www.bilibili.com/video/BV1fb1QzVE9A/) ( Bilibili )
 
 ### Paper
 
