@@ -10,7 +10,14 @@ AgentEmulator 是面向 AI 智能体行为与区块链相结合的场景、基�
 
 ### 演示视频
 
-[**AgentEmulator 演示视频**](https://www.bilibili.com/video/BV1d54g6oEST/)（Bilibili）
+[**AgentEmulator 运行演示 | 新手操作指引 | 以智能体执行算力交易场景为例**](https://www.bilibili.com/video/BV1d54g6oEST/)（ Bilibili ）
+
+[**AgentEmulator v1.0 Demo (English Narration) | Getting-Started Guide | An Agent Executes a Compute-Power Trading Scenario**](https://www.bilibili.com/video/BV1wW1QzmEhA/) ( Bilibili )
+
+[**AgentEmulator v2.0 演示：接入 LLM API，让 AI Agent 在链上自主决策｜贵金属购买实验全流程**](https://www.bilibili.com/video/BV1N2ytzDEHL/)（ Bilibili ）
+
+
+[**AgentEmulator v2.0 Demo (English Narration) | LLM API Mode | An Agent Trading Precious Metals**](https://www.bilibili.com/video/BV1fb1QzVE9A/) ( Bilibili )
 
 [**AgentEmulator 演示视频 2**](https://www.bilibili.com/video/BV1N2ytzDEHL/)（Bilibili）
 
