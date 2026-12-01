@@ -134,6 +134,15 @@ Development will focus on five areas: **identity, settlement, auditing, incentiv
 
 The source code is available on [GitHub](https://github.com/HuangLab-SYSU/agent-emulator).
 
+#### Repository branches
+
+- [`main`](https://github.com/HuangLab-SYSU/agent-emulator/tree/main) is the default branch. It contains AgentEmulator v2.0, which supports replaying agent behavior from Trace files and using an LLM API to let a single agent make autonomous decisions.
+- [`feature/2026Nov01-Demo-computingResourceTrading-basedOnV1.0`](https://github.com/HuangLab-SYSU/agent-emulator/tree/feature/2026Nov01-Demo-computingResourceTrading-basedOnV1.0) is based on AgentEmulator v1.0 and lets you reproduce the compute-power trading scenario shown in these videos.
+
+  [**AgentEmulator v1.0 Demo (Chinese Narration) | Getting-Started Guide | An Agent Executes a Compute-Power Trading Scenario**](https://www.bilibili.com/video/BV1d54g6oEST/) ( Bilibili )
+
+  [**AgentEmulator v1.0 Demo (English Narration) | Getting-Started Guide | An Agent Executes a Compute-Power Trading Scenario**](https://www.bilibili.com/video/BV1wW1QzmEhA/) ( Bilibili )
+
 ### Terminology
 
 This section describes the main terms in AgentEmulator, helping researchers understand how the system components, input files, and configuration files relate.
