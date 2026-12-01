@@ -142,6 +142,15 @@ AgentEmulator 将围绕 AI Agent 的“身份”“结算”“审计”“激�
 
 GitHub 代码仓库地址为：https://github.com/HuangLab-SYSU/agent-emulator
 
+#### 仓库分支
+
+- [`main`](https://github.com/HuangLab-SYSU/agent-emulator/tree/main) 是默认分支，包含 AgentEmulator v2.0 的代码，支持基于 Trace 文件回放 Agent 行为，以及接入 LLM API 驱动单个 Agent 自主决策。
+- [`feature/2026Nov01-Demo-computingResourceTrading-basedOnV1.0`](https://github.com/HuangLab-SYSU/agent-emulator/tree/feature/2026Nov01-Demo-computingResourceTrading-basedOnV1.0) 是基于 AgentEmulator v1.0 的算力交易演示分支，用于复现演示视频中的算力交易场景。
+
+  [**AgentEmulator 运行演示 | 新手操作指引 | 以智能体执行算力交易场景为例**](https://www.bilibili.com/video/BV1d54g6oEST/)（ Bilibili ）
+
+  [**AgentEmulator v1.0 Demo (English Narration) | Getting-Started Guide | An Agent Executes a Compute-Power Trading Scenario**](https://www.bilibili.com/video/BV1wW1QzmEhA/) ( Bilibili )
+
 ### 术语解释
 
 本节介绍 AgentEmulator 中的主要术语，帮助实验人员理解系统组成、输入文件和配置文件之间的关系。
