@@ -14,8 +14,6 @@ AgentEmulator is an **experimental tool** for scenarios that combine AI agent be
 
 [**AgentEmulator v2.0 Demo (English Narration) | LLM API Mode | An Agent Trading Precious Metals**](https://www.bilibili.com/video/BV1fb1QzVE9A/) ( Bilibili )
 
-[**AgentEmulator Demo Video 2**](https://www.bilibili.com/video/BV1N2ytzDEHL/) (on Bilibili)
-
 ### Paper
 
 [**AgentEmulator: A Blockchain-Empowered Testbed for Trustworthy AI Agent Infrastructure (HAL)**](https://hal.science/hal-05774794)
